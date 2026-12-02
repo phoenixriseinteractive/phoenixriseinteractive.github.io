@@ -2,10 +2,26 @@
   "applinks": {
     "details": [
       {
-        "appIDs": ["6M87ZYC2MG.com.uninotes.app"],
+        "appIDs": [
+          "6M87ZYC2MG.com.uninotes.app"
+        ],
         "components": [
-          { "/": "/n", "comment": "A Modulo note shared as a link" },
-          { "/": "/n/*", "comment": "A Modulo note shared as a link" }
+          {
+            "/": "/n",
+            "comment": "A Modulo note shared as a link"
+          },
+          {
+            "/": "/n/*",
+            "comment": "A Modulo note shared as a link"
+          },
+          {
+            "/": "/c",
+            "comment": "A Modulo course setup shared as a link"
+          },
+          {
+            "/": "/c/*",
+            "comment": "A Modulo course setup shared as a link"
+          }
         ]
       }
     ]

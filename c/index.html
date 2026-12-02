@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>A course setup from Modulo</title>
+<meta name="description" content="A coursemate's modules, shared from Modulo. Open it in Modulo and they are added to your year.">
+<meta name="robots" content="noindex">
+<meta name="apple-itunes-app" content="app-id=6812393003">
+<meta property="og:site_name" content="Modulo">
+<meta property="og:type" content="website">
+<meta property="og:title" content="My modules, ready for you in Modulo">
+<meta property="og:description" content="Open it in Modulo and these modules are added to your year. Your own stay as they are.">
+<meta property="og:url" content="https://phoenixriseinteractive.github.io/c/">
+<meta property="og:image" content="https://phoenixriseinteractive.github.io/og/modulo.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Modulo icon above the words: Your uni year, laid out.">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+  :root {
+    --bg: #F6F3EE;
+    --paper: #FFFFFF;
+    --ink: #1C1B22;
+    --soft: #5E5B6B;
+    --faint: #8E8A99;
+    --line: #E4DFD6;
+    --accent: #1C1B22;
+    --onAccent: #FFFFFF;
+    --tick: #3A7D5C;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #121116;
+      --paper: #1C1B22;
+      --ink: #F2F0F5;
+      --soft: #B9B5C4;
+      --faint: #8A8696;
+      --line: #2E2C36;
+      --accent: #F2F0F5;
+      --onAccent: #1C1B22;
+      --tick: #7BC4A0;
+    }
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: var(--bg); color: var(--ink); }
+  body {
+    font: 17px/1.55 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    padding: 24px 16px 48px;
+  }
+  main { max-width: 720px; margin: 0 auto; }
+  .brand { display: flex; align-items: center; gap: 10px; color: var(--soft); font-size: 15px; margin-bottom: 20px; }
+  .brand b { color: var(--ink); font-weight: 650; }
+  .sheet { background: var(--paper); border: 1px solid var(--line); border-radius: 18px; padding: 28px 24px 32px; }
+  .where { display: flex; align-items: center; gap: 8px; color: var(--soft); font-size: 15px; margin: 0 0 6px; }
+  .dot { width: 10px; height: 10px; border-radius: 3px; background: var(--tint, #5B8DEF); flex: none; }
+  h1 { font-size: 28px; line-height: 1.2; letter-spacing: -0.01em; margin: 0 0 22px; }
+  .block { margin: 0 0 14px; white-space: pre-wrap; overflow-wrap: anywhere; }
+  .todo { display: flex; gap: 10px; align-items: flex-start; margin: 0 0 10px; }
+  .box { width: 20px; height: 20px; border: 1.5px solid var(--faint); border-radius: 6px; flex: none; margin-top: 3px; display: grid; place-items: center; font-size: 13px; color: var(--onAccent); }
+  .box.done { background: var(--tick); border-color: var(--tick); }
+  .todo.done span { color: var(--faint); text-decoration: line-through; }
+  .scroll { overflow-x: auto; margin: 0 0 16px; }
+  table { border-collapse: collapse; min-width: 100%; font-size: 15px; }
+  td { border: 1px solid var(--line); padding: 8px 10px; vertical-align: top; white-space: pre-wrap; }
+  tr:first-child td { font-weight: 600; }
+  .note-left { color: var(--faint); font-size: 15px; font-style: italic; margin: 0 0 14px; }
+  .get { margin-top: 24px; background: var(--paper); border: 1px solid var(--line); border-radius: 18px; padding: 22px 24px; }
+  .get h2 { font-size: 19px; margin: 0 0 6px; }
+  .get p { color: var(--soft); margin: 0 0 16px; font-size: 15px; }
+  .perks { list-style: none; padding: 0; margin: 0 0 20px; }
+  .perks li { position: relative; padding-left: 26px; margin: 0 0 12px; color: var(--soft); font-size: 15px; }
+  .perks li::before { content: '✓'; position: absolute; left: 0; top: 0; color: var(--tick); font-weight: 700; }
+  .perks b { color: var(--ink); font-weight: 600; }
+  .have { margin: 14px 0 0 !important; font-size: 14px !important; }
+  .btn { display: inline-block; background: var(--accent); color: var(--onAccent); text-decoration: none; font-weight: 600; border-radius: 999px; padding: 12px 22px; }
+  .private { color: var(--faint); font-size: 13px; margin-top: 18px; text-align: center; }
+  .empty h1 { margin-bottom: 8px; }
+  .empty p { color: var(--soft); margin: 0; }
+  .mods { list-style: none; padding: 0; margin: 0; }
+  .mods li { display: flex; align-items: center; gap: 12px; padding: 12px 0; border-top: 1px solid var(--line); }
+  .mods li:first-child { border-top: 0; }
+  .mods .dot { width: 12px; height: 12px; border-radius: 4px; }
+  .steps { padding-left: 22px; margin: 0 0 20px; color: var(--soft); font-size: 15px; }
+  .steps li { margin: 0 0 8px; }
+  .steps b { color: var(--ink); font-weight: 600; }
+</style>
+</head>
+<body>
+<main>
+  <div class="brand"><b>Modulo</b><span>notes by week</span></div>
+  <article class="sheet" id="course">
+    <p class="where">Opening the course…</p>
+  </article>
+
+  <section class="get">
+    <h2>Add these modules in one tap.</h2>
+    <p>A coursemate shared their Modulo setup with you. It only ever adds modules: anything you already have stays as it is.</p>
+    <ol class="steps">
+      <li><b>Get Modulo</b>, free on the App Store.</li>
+      <li><b>Pick your university and course.</b> Your timetable can fill in the rest.</li>
+      <li><b>Tap this link again</b> on your iPhone or iPad, and these modules are added.</li>
+    </ol>
+    <a class="btn" id="get" href="https://apps.apple.com/app/id6812393003">Get Modulo free on the App Store</a>
+    <p class="have">Already have Modulo? Open this link on your iPhone or iPad and the modules go straight in.</p>
+  </section>
+
+  <p class="private">This course setup lives inside the link itself. It has module names only, no notes. Nothing was uploaded, and this page saves nothing.</p>
+</main>
+
+<script>
+(function () {
+  // The app's ten module colours (constants/theme.ts).
+  var TINTS = { blue: '#5B8DEF', green: '#5AA373', amber: '#C89449', rose: '#C96E7F', violet: '#8A6DC1', teal: '#4FA39B', lime: '#96AB52', clay: '#BE7150', sky: '#4E9FC4', plum: '#B06BA8' };
+  // Phoenix Rise's provider token for Apple campaign links (App Store Connect,
+  // Analytics, Campaign link generator). Empty until it is copied in.
+  var PROVIDER_TOKEN = '129460206';
+  if (PROVIDER_TOKEN) document.getElementById('get').href = 'https://apps.apple.com/app/apple-store/id6812393003?pt=' + PROVIDER_TOKEN + '&ct=course-page&mt=8';
+  var B64 = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_';
+  var box = document.getElementById('course');
+
+  function el(tag, cls, text) {
+    var e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (text != null) e.textContent = text;
+    return e;
+  }
+
+  function fail(title, body) {
+    box.className = 'sheet empty';
+    box.innerHTML = '';
+    box.appendChild(el('h1', null, title));
+    box.appendChild(el('p', null, body));
+  }
+
+  function fromB64(text) {
+    var vals = [];
+    for (var i = 0; i < text.length; i++) {
+      var v = B64.indexOf(text[i]);
+      if (v < 0) return null;
+      vals.push(v);
+    }
+    if (vals.length % 4 === 1) return null;
+    var out = [];
+    for (var j = 0; j < vals.length; j += 4) {
+      var n = (vals[j] << 18) | (vals[j + 1] << 12) | ((vals[j + 2] || 0) << 6) | (vals[j + 3] || 0);
+      out.push((n >> 16) & 255);
+      if (j + 2 < vals.length) out.push((n >> 8) & 255);
+      if (j + 3 < vals.length) out.push(n & 255);
+    }
+    return new Uint8Array(out);
+  }
+
+  function inflate(bytes) {
+    if (typeof DecompressionStream === 'function') {
+      var stream = new Blob([bytes]).stream().pipeThrough(new DecompressionStream('deflate-raw'));
+      return new Response(stream).text();
+    }
+    return Promise.reject(new Error('old browser'));
+  }
+
+  function show(course) {
+    box.innerHTML = '';
+    var mods = (course.modules || []).filter(function (m) { return m && typeof m.name === 'string' && m.name.trim(); }).slice(0, 40);
+    var sub = [course.year, mods.length === 1 ? '1 module' : mods.length + ' modules'].filter(Boolean).join(' \u00b7 ');
+    box.appendChild(el('p', 'where', sub));
+    var heading = (typeof course.course === 'string' && course.course.trim()) || 'A coursemate\u2019s modules';
+    box.appendChild(el('h1', null, heading));
+    document.title = heading + ' \u00b7 Modulo';
+    var list = el('ul', 'mods');
+    mods.forEach(function (m) {
+      var li = el('li');
+      var dot = el('span', 'dot');
+      dot.style.background = TINTS[m.tint] || TINTS.blue;
+      li.appendChild(dot);
+      li.appendChild(el('span', null, m.name.trim().slice(0, 80)));
+      list.appendChild(li);
+    });
+    box.appendChild(list);
+  }
+
+  var hash = location.hash.slice(1);
+  if (!hash) {
+    fail('No course in this link', 'Ask whoever sent it to share their course setup again from Modulo.');
+    return;
+  }
+  var bytes = fromB64(hash);
+  if (!bytes || !bytes.length) {
+    fail('This link is broken', 'Part of it may have been cut off. Ask whoever sent it to share it again.');
+    return;
+  }
+  inflate(bytes).then(function (text) {
+    var course = JSON.parse(text);
+    if (!course || course.kind !== 'modulo-course' || !Array.isArray(course.modules)) throw new Error('not a course');
+    show(course);
+  }).catch(function (e) {
+    if (e && e.message === 'old browser') fail('Update your browser to read this', 'This page needs a newer browser. You can also open the link in Modulo.');
+    else fail('This link is broken', 'Part of it may have been cut off. Ask whoever sent it to share it again.');
+  });
+})();
+</script>
+</body>
+</html>
